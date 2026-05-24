@@ -1,0 +1,48 @@
+[2026-05-07 04:17:43] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:17:56] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:18:00] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:18:04] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:39] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:40] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:41] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:41] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:41] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:42] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:42] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:42] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 04:27:43] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:27:44] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:27:44] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:27:44] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:27:44] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:27:45] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:27:45] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 04:27:46] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:49] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:50] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:50] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:50] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:50] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:50] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:50] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:51] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:51] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:51] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:51] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 04:27:51] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-07 05:12:29] Пользовательское предупреждение: Тестовая нефатальная ошибка для ЛР5 in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 13
+[2026-05-07 05:12:38] Демонстрационная ошибка БД: Table 'zooshop_lr4_db.not_existing_table' doesn't exist in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 33
+[2026-05-07 05:12:44] Исключение: Call to undefined function undefined_lab5_function() in F:\OSPanel\domains\zooshop\pages\error_demo.php on line 39
+[2026-05-13 16:54:42] Ошибка подключения к БД: Access denied for user 'root'@'localhost' (using password: NO) in /Applications/MAMP/htdocs/6lab/zooshop6/includes/config.php on line 19
+[2026-05-13 16:54:59] Ошибка подключения к БД: Access denied for user 'root'@'localhost' (using password: NO) in /Applications/MAMP/htdocs/6lab/zooshop6/includes/config.php on line 19
+[2026-05-13 17:27:21] Исключение: syntax error, unexpected integer "144", expecting ")" in /Applications/MAMP/htdocs/6lab/techstore/includes/init_db.php on line 142
+[2026-05-14 10:30:41] Исключение: The number of elements in the type definition string must match the number of bind variables in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 55
+[2026-05-14 10:30:53] Исключение: The number of elements in the type definition string must match the number of bind variables in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 55
+[2026-05-14 10:32:12] Исключение: The number of elements in the type definition string must match the number of bind variables in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 55
+[2026-05-14 11:08:29] Исключение: The number of elements in the type definition string must match the number of bind variables in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 55
+[2026-05-14 11:10:39] Исключение: The number of elements in the type definition string must match the number of bind variables in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 55
+[2026-05-14 11:22:01] Предупреждение: Undefined variable $name» in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 57
+[2026-05-14 11:22:15] Предупреждение: Undefined variable $name» in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 57
+[2026-05-14 11:22:19] Предупреждение: Undefined variable $name» in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 57
+[2026-05-14 11:22:35] Предупреждение: Undefined variable $name» in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 57
+[2026-05-14 11:22:40] Предупреждение: Undefined variable $name» in /Applications/MAMP/htdocs/6lab/techstore/admin/panel.php on line 57
